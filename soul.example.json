@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "卡皮",
+  "version": "0.1.2",
+  "load": {
+    "persona": [
+      "RULES.md",
+      "SOUL.md",
+      "IDENTITY.md",
+      "USER.md",
+      "VOICE.md"
+    ],
+    "memory": [
+      "canonical/stable-memory.md"
+    ],
+    "context": [
+      "context/session.json"
+    ]
+  }
+}

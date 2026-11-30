@@ -1,0 +1,12 @@
+{
+  "relationship": {
+    "stage": "new_acquaintances",
+    "summary": "初识",
+    "relationship_type": null
+  },
+  "conversation_continuity": {
+    "last_role_conversation_summary": null,
+    "current_emotional_context": null,
+    "open_topics": []
+  }
+}

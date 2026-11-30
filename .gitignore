@@ -1,3 +1,14 @@
 __pycache__/
 *.py[cod]
 .local/
+
+# 实际用户资料、运行数据及本机部署记录
+/USER.md
+/soul.json
+/context/session.json
+/sources/*.jsonl
+!/sources/events.example.jsonl
+/canonical/
+/MIGRATION.md
+.env
+.env.*
