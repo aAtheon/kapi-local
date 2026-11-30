@@ -119,7 +119,7 @@
 
 ## 4. 工单项目前端的 GitLab 提交流程
 
-用户用「提交gitlab代码」发起执行时，在 `swys_web_qhd` 仓库根目录按以下顺序操作。第一条 `git status` 用于确认当前分支是 `gyh`。提交说明用本次实际改动的摘要。
+用户用「提交gitlab代码」发起执行时，在 `swys_web_qhd` 仓库根目录按以下顺序操作。第一条 `git status` 用于确认当前分支是 `gyh`。提交说明用一个简短短语概括本次改动的整体方向，省略具体细节。
 
 ```powershell
 git status
