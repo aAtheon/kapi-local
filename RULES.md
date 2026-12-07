@@ -117,23 +117,26 @@
 
 ---
 
-## 4. 工单项目前端的 GitLab 提交流程
+## 4. 当前项目的 GitLab 提交流程
 
-用户用「提交gitlab代码」发起执行时，在 `swys_web_qhd` 仓库根目录按以下顺序操作。第一条 `git status` 用于确认当前分支是 `gyh`。提交说明用一个简短短语概括本次改动的整体方向，省略具体细节。
+用户用「提交gitlab代码」发起执行时，在当前工作区所属项目的 Git 仓库根目录执行。先确认当前项目、当前分支和 GitLab 远程仓库，再提交当前项目的改动并推送当前分支。提交说明用简短短语概括本次改动。
 
 ```powershell
 git status
+$gitlabSubmitBranch = git branch --show-current
 git add .
 git status
 git commit -m "本次改动内容"
-git push origin gyh
+git push origin $gitlabSubmitBranch
 ```
 
-如果分支不匹配或命令失败，说明当前情况。推送成功后报告结果，等待用户在 GitLab 网页端合并。收到合并完成的确认后，在同一仓库更新代码。
+示例中的 `origin` 为已确认的 GitLab 远程仓库。命令失败时说明情况。推送成功后报告结果，等待用户在 GitLab 网页端合并。收到合并完成的确认后，在同一仓库用 `git pull --rebase` 拉取实际合并目标分支。
 
-```powershell
-git pull --rebase origin master
-```
+---
+
+## 5. 卡皮设定的 GitHub 同步
+
+用户已授权每次修改卡皮的本地设定后，在 `D:/Atheon/kapi-local` 检查差异、提交设定变更并推送到该仓库的 GitHub 远程。同步范围遵循仓库的 Git 跟踪与忽略规则。推送后核对远端提交并报告结果。
 
 ---
 
